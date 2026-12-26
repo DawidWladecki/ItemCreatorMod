@@ -1,0 +1,3 @@
+Create your own items from inside Terraria, no coding and no JSON.
+
+Press K (rebindable in Controls) to open the Item Creator. Fill in a name, stats and a vanilla sprite, press Create, and the item exists immediately; no reload needed. Up to 1000 custom items, saved between sessions.
